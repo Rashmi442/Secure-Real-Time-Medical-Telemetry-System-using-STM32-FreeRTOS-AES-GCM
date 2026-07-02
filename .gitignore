@@ -1,0 +1,24 @@
+# STM32CubeIDE generated folders
+Debug/
+Release/
+
+# Object files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# IDE files
+.settings/
+*.launch
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
