@@ -16,7 +16,7 @@ The primary objective of this project is to demonstrate concepts in:
 • Inter-Task Synchronization
 • Host-Device Integration
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 🚀 Key Features
 
 ✓ Software-generated physiological telemetry simulation
@@ -30,7 +30,7 @@ The primary objective of this project is to demonstrate concepts in:
 ✓ Python-based telemetry visualization
 ✓ Multi-threaded embedded software architecture
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 🏗️ System Architecture
 
                   +-----------------------------------+
@@ -61,7 +61,7 @@ The primary objective of this project is to demonstrate concepts in:
                                     ▼
                       Real-Time Visualization
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 ⚙️ FreeRTOS Task Architecture
 
 VitalTask
@@ -88,7 +88,7 @@ Priority: Low
 Function:
 Monitors system health, stack usage, runtime statistics, and refreshes the Independent Watchdog.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 🔐 Security Architecture
 
 To ensure confidentiality, authenticity, and integrity of telemetry data, the system implements Authenticated Encryption with Associated Data (AEAD) using AES-128-GCM.
@@ -102,7 +102,7 @@ Security Features
 • Replay Protection: Non-repeating IV generation
 • Authenticated Decryption: Invalid packets are discarded
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 🛠️ Technology Stack
 
 Embedded Hardware
@@ -127,7 +127,7 @@ Host Application
 • Cryptography
 • Matplotlib
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 
 📂 Project Structure
 
@@ -144,11 +144,12 @@ secure-rtos-telemetry-stm32/
 ├── README.md
 └── .gitignore
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 📸 Demonstration
 
 https://drive.google.com/drive/folders/1hic1t2e3JTPBbUTOt2A08kYRcPS9kM-X?usp=drive_link
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
 🚀 Getting Started
 
 1. Clone the Repository
@@ -172,7 +173,7 @@ python receiver.py --port COM3 --baud 115200
 
 Replace COM3 with your target serial port.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 📊 Project Highlights
 
 • Real-time embedded software design
@@ -184,7 +185,7 @@ Replace COM3 with your target serial port.
 • STM32 and Python integration
 • Multi-threaded secure telemetry framework
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 🗺️ Future Improvements
 
 □ ESP8266/ESP32 wireless telemetry
@@ -195,21 +196,16 @@ Replace COM3 with your target serial port.
 □ AI-based anomaly detection
 □ OTA firmware updates
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 📌 Note
 
 This project currently utilizes software-generated physiological telemetry data to validate the real-time scheduling, secure communication, encryption, and telemetry pipeline architecture.
 The framework is designed to support integration with physical biomedical sensors such as the AD8232 ECG module and MAX30102 pulse oximeter in future versions.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 👩‍💻 Author
 
 Rashmi R
 B.E. Electronics and Communication Engineering
 GitHub: https://github.com/Rashmi442
 Email: rashmiramasamy07@gmail.com
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-📄 License
-
-This project is licensed under the MIT License.
