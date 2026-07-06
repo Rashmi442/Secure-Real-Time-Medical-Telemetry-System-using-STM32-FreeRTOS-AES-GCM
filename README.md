@@ -33,34 +33,25 @@ The primary objective of this project is to demonstrate concepts in:
 
 🏗️ System Architecture
 
-                  +-----------------------------------+
-                  |        STM32F411RE Core           |
-                  +-----------------------------------+
-                                    |
-                         FreeRTOS Scheduler
-                                    |
-         +-----------------+--------+--------+------------------+
-         |                 |                 |                  |
-         ▼                 ▼                 ▼                  ▼
-   [ VitalTask ]    [ CryptoTask ]    [ UartDmaTask ]    [ MonitorTask ]
-         |                 |                 |                  |
-         ▼                 ▼                 ▼                  ▼
-     Raw Vitals      AES-GCM Data      UART DMA TX       System Monitor
-         |                 |                 |
-         +-----------------+-----------------+
-                                    |
-                                    ▼
-                            USB Virtual COM
-                                    |
-                                    ▼
-                           Python Receiver
-                                    |
-                                    ▼
-                       AES-GCM Authentication
-                                    |
-                                    ▼
-                      Real-Time Visualization
+    A[STM32F411RE Core] --> B[FreeRTOS Scheduler]
 
+    B --> C[VitalTask]
+    B --> D[CryptoTask]
+    B --> E[UartDmaTask]
+    B --> F[MonitorTask]
+
+    C --> G[Raw Vital Data]
+    D --> H[AES-GCM Encryption]
+    E --> I[UART DMA Transmission]
+    F --> J[System Monitoring]
+
+    G --> K[USB Virtual COM Port]
+    H --> K
+    I --> K
+
+    K --> L[Python Receiver]
+    L --> M[AES-GCM Authentication]
+    M --> N[Real-Time Visualization]
 
 ⚙️ FreeRTOS Task Architecture
 
@@ -126,23 +117,6 @@ Host Application
 • PySerial
 • Cryptography
 • Matplotlib
-
-
-
-📂 Project Structure
-
-secure-rtos-telemetry-stm32/
-
-├── Core/                 Application code and FreeRTOS tasks
-├── Drivers/              STM32 HAL and CMSIS drivers
-├── Middlewares/          FreeRTOS kernel
-├── MBEDTLS/              AES-GCM cryptographic library
-├── python_receiver/      Python receiver and visualization
-├── docs/                 Screenshots and diagrams
-
-├── secure-rtos-telemetry-stm32.ioc
-├── README.md
-└── .gitignore
 
 
 📸 Demonstration
